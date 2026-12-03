@@ -1,6 +1,6 @@
 # Lingstyle
 
-Lingstyle 为 Claude Code 和 Codex 分别提供 task-first 和 code-review Skill，通过本地网页展示项目任务和审查结果。需要 Node.js 18 或更高版本，无需 MCP。
+Lingstyle 为 Claude Code 和 Codex 分别提供 task-first 和 code-review Skill，通过本地网页展示项目任务和审查结果。
 
 两个插件分别放在 `plugins/claude/` 和 `plugins/codex/`，各自包含 Skill 和运行文件，可以分别调整产物。
 
