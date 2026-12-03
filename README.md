@@ -1,15 +1,28 @@
-# Lingstyle Codex 插件
+# Lingstyle
 
-Lingstyle 为 Codex 提供 task-first 工作流和任务画布。插件包含 MCP、预构建画布与 Skill，安装时无需运行 `npm install`。
+Lingstyle 为 Claude Code 和 Codex 分别提供 task-first 和 code-review Skill，通过本地网页展示项目任务和审查结果。需要 Node.js 18 或更高版本，无需 MCP。
 
-## 安装
+两个插件分别放在 `plugins/claude/` 和 `plugins/codex/`，各自包含 Skill 和运行文件，可以分别调整产物。
 
-请阅读 [Codex 安装指南](CODEX.INSTALL.md)，其中包含可以直接交给 Codex 执行的安装指令和手动安装方式。
+- [Claude Code 安装说明](CLAUDE.INSTALL.md)
+- [Codex 安装说明](CODEX.INSTALL.md)
 
-## 使用
+## Claude Code
 
-在项目对话中使用 `task-first` skill，通过 `lingstyle` MCP 的 `open_task_canvas` 打开任务画布。画布工具栏支持复制地址，在本机浏览器打开相同的任务视图。
+在 Claude Code 会话中依次运行：
 
-插件提供 `PostToolUse` 和 `Stop` hooks，通知已打开的画布刷新。首次安装或更新后，请在 Codex 的“Review hooks”或“Settings > Hooks”中审核并信任；hooks 未启用时画布仍会定期刷新。升级已有插件后，若本地 daemon 仍在运行，需先重启该 daemon 才能启用推送。
+```text
+/plugin marketplace add mybricks/lingstyle-plugin
+/plugin install lingstyle@lingstyle
+```
 
-本仓库包含从 Lingstyle 源码构建的 Codex 发布产物。
+详见 [Claude Code 安装说明](CLAUDE.INSTALL.md)。
+
+## Codex
+
+```sh
+codex plugin marketplace add mybricks/lingstyle-plugin
+codex plugin add lingstyle@lingstyle
+```
+
+详见 [Codex 安装说明](CODEX.INSTALL.md)。

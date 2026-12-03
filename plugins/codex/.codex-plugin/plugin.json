@@ -1,0 +1,13 @@
+{
+  "name": "lingstyle",
+  "description": "Project-local task-first workflow and task canvas",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Lingstyle",
+    "shortDescription": "Project tasks and overview",
+    "developerName": "Lingstyle",
+    "category": "Productivity"
+  },
+  "repository": "https://github.com/mybricks/lingstyle-plugin",
+  "version": "0.3.0"
+}

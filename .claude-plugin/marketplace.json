@@ -1,0 +1,13 @@
+{
+  "name": "lingstyle",
+  "owner": {
+    "name": "MyBricks"
+  },
+  "plugins": [
+    {
+      "name": "lingstyle",
+      "source": "./plugins/claude",
+      "description": "Task-first workflow and local code review viewer"
+    }
+  ]
+}

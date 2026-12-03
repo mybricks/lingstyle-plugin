@@ -1,7 +1,0 @@
-{
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "lingstyle",
-  "version": "0.2.0",
-  "description": "Project-local task-first workflow and task canvas",
-  "repository": "https://github.com/mybricks/lingstyle-codex-plugin"
-}

@@ -1,9 +1,0 @@
-{
-  "mcpServers": {
-    "lingstyle": {
-      "command": "node",
-      "args": ["./dist/mcp.mjs"],
-      "cwd": "."
-    }
-  }
-}
