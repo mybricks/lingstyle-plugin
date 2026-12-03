@@ -1,5 +1,6 @@
 {
   "name": "lingstyle",
   "description": "Task-first workflow and local code review viewer",
-  "version": "0.3.0"
+  "version": "0.3.1",
+  "skills": "./plugins/claude/skills/"
 }

@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "lingstyle",
-      "source": "./plugins/claude",
+      "source": "./",
       "description": "Task-first workflow and local code review viewer"
     }
   ]
